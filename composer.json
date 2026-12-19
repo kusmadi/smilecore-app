@@ -1,0 +1,31 @@
+{
+    "name": "smilecore/app",
+    "description": "SmileCore application starter: CRUD, REST API, queue, and notification examples.",
+    "type": "project",
+    "license": "MIT",
+    "version": "1.0.0-rc",
+    "require": {
+        "php": ">=8.4.1",
+        "smilecore/framework": "1.0.0-rc",
+        "smilecore/cli": "1.0.0-rc"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Database\\Factories\\": "database/factories/",
+            "Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "scripts": {
+        "post-create-project-cmd": [
+            "@php scripts/post-create-project.php"
+        ],
+        "serve": "php -S 127.0.0.1:8000 -t public"
+    },
+    "config": {
+        "sort-packages": true,
+        "optimize-autoloader": true
+    },
+    "minimum-stability": "RC",
+    "prefer-stable": true
+}
