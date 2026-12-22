@@ -3,11 +3,11 @@
     "description": "SmileCore application starter: CRUD, REST API, queue, and notification examples.",
     "type": "project",
     "license": "MIT",
-    "version": "1.0.0-rc",
+    "version": "1.0.0-rc2",
     "require": {
         "php": ">=8.4.1",
-        "smilecore/framework": "1.0.0-rc",
-        "smilecore/cli": "1.0.0-rc"
+        "smilecore/framework": "1.0.0-rc2",
+        "smilecore/cli": "1.0.0-rc2"
     },
     "autoload": {
         "psr-4": {
